@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
 <title>Política de Privacidade | SESAGRE</title>
 <meta content="#0a2540" name="theme-color">
 <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="sesagre2/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="sesagre2/favicon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="sesagre2/apple-touch-icon.png">
@@ -15,28 +15,35 @@
 tailwind.config = { theme: { extend: { fontFamily: { headline: ['Montserrat', 'sans-serif'], body: ['Open Sans', 'sans-serif'] } } } };
 </script>
 <style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:clip}
+body{overflow-x:clip;min-width:320px;-webkit-tap-highlight-color:transparent}
+img,svg{max-width:100%;height:auto}
 ::selection{background:#fe6b00;color:#ffffff}
 :focus-visible{outline:2px solid #fe6b00;outline-offset:3px}
 html{scroll-behavior:smooth}
 body{scrollbar-color:#0a2540 #e8eef6}
+a,button{touch-action:manipulation}
+h1,h2,p,li,a{overflow-wrap:break-word}
+@media (max-width:420px){.policy-shell{padding-left:1rem!important;padding-right:1rem!important}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body class="bg-[#f6f9ff] font-body text-[#161c22] antialiased">
 <a class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[70] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:font-headline focus:text-sm focus:font-bold focus:text-[#0a2540] focus:shadow-lg" href="#conteudo">Ir para o conteúdo principal</a>
 <header class="bg-[#0a2540] text-white">
-<div class="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-4 px-5 py-5 md:px-10">
-<a class="flex items-center" href="sesagre2.html">
+<div class="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-4 px-5 py-5 md:px-10 policy-shell">
+<a class="flex items-center min-h-[44px]" href="index.html">
 <img alt="SESAGRE" class="h-10 w-auto object-contain brightness-0 invert" width="600" height="200" src="sesagre2/logo-sesagre-600.webp">
 </a>
 <nav aria-label="Navegação de políticas" class="flex flex-wrap items-center gap-5 font-headline text-xs font-bold uppercase tracking-[0.08em]">
-<a class="text-slate-200 transition-colors hover:text-[#fe6b00]" href="cookies.html">Cookies</a>
-<a class="text-[#fe6b00]" href="politica-de-privacidade.html">Privacidade</a>
-<a class="text-slate-200 transition-colors hover:text-[#fe6b00]" href="sesagre2.html">Voltar ao site</a>
+<a class="inline-flex items-center min-h-[44px] text-slate-200 transition-colors hover:text-[#fe6b00]" href="cookies.html">Cookies</a>
+<a class="inline-flex items-center min-h-[44px] text-[#fe6b00]" href="politica-de-privacidade.html">Privacidade</a>
+<a class="inline-flex items-center min-h-[44px] text-slate-200 transition-colors hover:text-[#fe6b00]" href="index.html">Voltar ao site</a>
 </nav>
 </div>
 </header>
-<main id="conteudo" tabindex="-1" class="mx-auto max-w-[1320px] px-5 py-12 md:px-10 lg:py-16">
+<main id="conteudo" tabindex="-1" class="mx-auto max-w-[1320px] px-5 py-10 sm:py-12 md:px-10 lg:py-16 policy-shell">
 <div class="grid grid-cols-1 gap-10 lg:grid-cols-12">
 <article class="lg:col-span-8">
 <h1 class="font-headline text-4xl font-extrabold uppercase tracking-tight text-[#0a2540] lg:text-5xl">Política de Privacidade</h1>
@@ -91,8 +98,8 @@ body{scrollbar-color:#0a2540 #e8eef6}
 </div>
 </div>
 <div class="mt-8 flex flex-wrap gap-3">
-<a class="rounded-lg border border-[#0a2540] px-5 py-3 font-headline text-xs font-bold uppercase tracking-wider text-[#0a2540] transition-colors hover:bg-[#0a2540] hover:text-white" href="sesagre2.html">Voltar ao site</a>
-<a class="rounded-lg bg-[#fe6b00] px-5 py-3 font-headline text-xs font-bold uppercase tracking-wider text-white transition-colors hover:bg-[#ea580c]" href="cookies.html">Ver Política de Cookies</a>
+<a class="inline-flex items-center justify-center min-h-[48px] rounded-lg border border-[#0a2540] px-5 py-3 font-headline text-xs font-bold uppercase tracking-wider text-[#0a2540] transition-colors hover:bg-[#0a2540] hover:text-white" href="index.html">Voltar ao site</a>
+<a class="inline-flex items-center justify-center min-h-[48px] rounded-lg bg-[#fe6b00] px-5 py-3 font-headline text-xs font-bold uppercase tracking-wider text-white transition-colors hover:bg-[#ea580c]" href="cookies.html">Ver Política de Cookies</a>
 </div>
 </article>
 <aside class="lg:col-span-4">
@@ -118,12 +125,12 @@ body{scrollbar-color:#0a2540 #e8eef6}
 </div>
 </main>
 <footer class="bg-[#0a2540] text-slate-300">
-<div class="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-4 px-5 py-8 text-sm md:px-10">
+<div class="mx-auto flex max-w-[1320px] flex-col sm:flex-row sm:flex-wrap items-start sm:items-center justify-between gap-4 px-5 py-8 text-sm md:px-10 policy-shell">
 <p>© 2026 SESAGRE Ltda. Infraestrutura Pesada &amp; Equipamentos Comerciais. Todos os direitos reservados.</p>
 <div class="flex flex-wrap items-center gap-5">
-<a class="transition-colors hover:text-white" href="cookies.html">Cookie</a>
-<a class="transition-colors hover:text-white" href="politica-de-privacidade.html">Política de Privacidade</a>
-<a class="transition-colors hover:text-white" href="sesagre2.html">Voltar ao site</a>
+<a class="inline-flex items-center min-h-[44px] transition-colors hover:text-white" href="cookies.html">Cookies</a>
+<a class="inline-flex items-center min-h-[44px] transition-colors hover:text-white" href="politica-de-privacidade.html">Política de Privacidade</a>
+<a class="inline-flex items-center min-h-[44px] transition-colors hover:text-white" href="index.html">Voltar ao site</a>
 </div>
 </div>
 </footer>
